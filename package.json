@@ -1,0 +1,17 @@
+{
+  "name": "squareword-daily-press",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SquareWord — a quiet, nostalgic daily newspaper puzzle platform starting with Proof.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "generate:editions": "node scripts/generate-editions.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
