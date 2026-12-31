@@ -1,0 +1,50 @@
+{
+  "id": "2027-02-01",
+  "edition": 33,
+  "center": "H",
+  "outer": [
+    "O",
+    "L",
+    "D",
+    "I",
+    "N",
+    "G"
+  ],
+  "words": [
+    "DHONI",
+    "DHOON",
+    "DOGHOOD",
+    "DOLLHOOD",
+    "GODHOOD",
+    "HIDLING",
+    "HIGDON",
+    "HIGH",
+    "HILDING",
+    "HILL",
+    "HIND",
+    "HING",
+    "HINOID",
+    "HOGGIN",
+    "HOGHOOD",
+    "HOGLING",
+    "HOIN",
+    "HOLD",
+    "HOLDING",
+    "HOLING",
+    "HOLL",
+    "HOLLIN",
+    "HOLLO",
+    "HOLLONG",
+    "HONDO",
+    "HONG",
+    "HOOD",
+    "HOODOO",
+    "HOON",
+    "LIONHOOD",
+    "NIGH"
+  ],
+  "pangrams": [
+    "HOLDING"
+  ],
+  "maxScore": 146
+}

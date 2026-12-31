@@ -12,6 +12,7 @@ import {
 } from '../platform/storage';
 import { renderMilestoneCertificate } from '../games/proof/share';
 import { loadProofStats, saveProofStats } from '../games/proof/state';
+import { loadHoneycombStats } from '../games/honeycomb/state';
 import { openCertificateModal } from './certificateModal';
 
 function createModalShell(
@@ -184,15 +185,27 @@ export function openKeepsakesModal(
   });
   body.appendChild(distSection);
 
-  // Reader's Proof milestone stamps.
+  // Reader's Proof milestone stamps (across Wordle & Honeycomb).
   const stampsHead = document.createElement('div');
   stampsHead.className = 'section-kicker stamps-kicker';
   stampsHead.textContent = 'Reader’s Proof Stamps';
   body.appendChild(stampsHead);
 
+  const hcStats = loadHoneycombStats();
+  if (hcStats.totalWordsFound > 0) {
+    const hcSummary = document.createElement('p');
+    hcSummary.className = 'setting-desc';
+    hcSummary.textContent = `Honeycomb ledger: ${hcStats.totalWordsFound} words logged · ${hcStats.totalPangrams} pangrams · Streak ${hcStats.currentStreak}`;
+    body.appendChild(hcSummary);
+  }
+
   const earnedMap = new Map<number, EarnedKeepsake>();
-  for (const ks of proofSummary.keepsakes) {
-    earnedMap.set(ks.days, ks);
+  for (const s of summaries) {
+    for (const ks of s.keepsakes) {
+      if (!earnedMap.has(ks.days)) {
+        earnedMap.set(ks.days, ks);
+      }
+    }
   }
 
   const grid = document.createElement('div');

@@ -74,6 +74,15 @@ src/
 
 ---
 
+## Global “Today’s Readers” Wordle stats (optional)
+
+By default, each browser tracks its own line distribution locally. To also show **how many total readers solved today’s Wordle in 1–6 lines** (`api/wordle-stats.ts`):
+
+1. In your Vercel project, go to **Storage → Add → Upstash Redis** (free tier). Vercel sets `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` automatically.
+2. Redeploy. Once connected, the completed Wordle card quietly displays **Today’s Readers** (highlighting your own row). Without Redis attached, the endpoint returns `{ configured: false }` and the UI stays silent with no errors.
+
+---
+
 ## Instagram-shareable Reader’s Proof cards
 
 - Rendered client-side on `<canvas>` in native **Story (`1080 × 1920`)** or **Square (`1080 × 1080`)** format.

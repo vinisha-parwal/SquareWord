@@ -6,6 +6,11 @@ import {
 import { getNextMilestone, type EarnedKeepsake } from '../../platform/milestones';
 import type { GameDefinition, GameSummary, PlatformContext } from '../../platform/registry';
 import { playGentleChime, playKeyTap, playStamp } from '../../platform/sound';
+import {
+  fetchGlobalWordleStats,
+  reportWordleResult,
+  type GlobalWordleStats,
+} from './globalStats';
 import { buildKeyboardStatuses, checkHardMode, evaluateGuess } from './evaluate';
 import { fetchProofEdition, peekProofEdition, type ProofEdition } from './puzzle';
 import {
@@ -87,6 +92,8 @@ export const proofGame: GameDefinition = {
     let countdownTimer: number | undefined;
     let noticeTimer: number | undefined;
     let newlyEarnedKeepsake: EarnedKeepsake | null = null;
+    let globalStats: GlobalWordleStats | null = null;
+    let globalStatsLoadedFor: string | null = null;
 
     container.innerHTML = '';
 
@@ -460,10 +467,57 @@ export const proofGame: GameDefinition = {
         getMsUntilNextMidnight(),
       )}</span>`;
 
-      summaryEl.append(head, statRow, actions, foot);
+      summaryEl.append(head, statRow);
+
+      // Optional global "Today's Readers" line breakdown (renders once Redis is attached).
+      if (globalStats && globalStats.total > 0) {
+        const readersWrap = document.createElement('div');
+        readersWrap.className = 'global-readers';
+        const rHead = document.createElement('div');
+        rHead.className = 'section-kicker';
+        rHead.textContent = `Today’s Readers · ${globalStats.total} ${globalStats.total === 1 ? 'entry' : 'entries'}`;
+        readersWrap.appendChild(rHead);
+
+        const maxCount = Math.max(1, ...globalStats.distribution, globalStats.failed);
+        globalStats.distribution.forEach((cnt, idx) => {
+          const isMine = won && state.guesses.length === idx + 1;
+          const row = document.createElement('div');
+          row.className = 'dist-row';
+          const lbl = document.createElement('span');
+          lbl.className = 'dist-label';
+          lbl.textContent = String(idx + 1);
+          const track = document.createElement('div');
+          track.className = 'dist-track';
+          const bar = document.createElement('div');
+          bar.className = isMine
+            ? 'dist-bar is-mine'
+            : cnt > 0
+              ? 'dist-bar is-nonzero'
+              : 'dist-bar';
+          bar.style.width = `${Math.max(cnt > 0 ? 10 : 3, Math.round((cnt / maxCount) * 100))}%`;
+          bar.textContent = String(cnt);
+          track.appendChild(bar);
+          row.append(lbl, track);
+          readersWrap.appendChild(row);
+        });
+        summaryEl.appendChild(readersWrap);
+      }
+
+      summaryEl.append(actions, foot);
 
       if (countdownTimer !== undefined) window.clearInterval(countdownTimer);
       countdownTimer = window.setInterval(updateCountdown, 1000);
+
+      // Fetch global counts once per completed edition.
+      if (globalStatsLoadedFor !== state.puzzleId) {
+        globalStatsLoadedFor = state.puzzleId;
+        void fetchGlobalWordleStats(state.puzzleId).then((res) => {
+          if (res) {
+            globalStats = res;
+            renderSummaryCard();
+          }
+        });
+      }
     }
 
     function renderYesterdaySlip(): void {
@@ -553,6 +607,13 @@ export const proofGame: GameDefinition = {
         if (won) {
           window.setTimeout(() => playGentleChime(), 420);
         }
+        globalStatsLoadedFor = state.puzzleId;
+        void reportWordleResult(state.puzzleId, won, state.guesses.length).then((res) => {
+          if (res) {
+            globalStats = res;
+            renderSummaryCard();
+          }
+        });
         ctx.onStateUpdated();
       } else {
         saveProofGameState(state);
@@ -643,6 +704,8 @@ export const proofGame: GameDefinition = {
       todayId = newDateId;
       pendingRolloverId = null;
       newlyEarnedKeepsake = null;
+      globalStats = null;
+      globalStatsLoadedFor = null;
       rolloverEl.hidden = true;
       reconciled = loadAndReconcileProofState(todayId);
       state = reconciled.state;

@@ -1,0 +1,48 @@
+{
+  "id": "2027-03-02",
+  "edition": 62,
+  "center": "L",
+  "outer": [
+    "Q",
+    "U",
+    "I",
+    "C",
+    "K",
+    "Y"
+  ],
+  "words": [
+    "CLICK",
+    "CLICKY",
+    "CLIQUY",
+    "CLUCK",
+    "CULL",
+    "CULLY",
+    "CYCLIC",
+    "ICILY",
+    "ILICIC",
+    "ILLY",
+    "KILL",
+    "KILLCU",
+    "KILLICK",
+    "KILLY",
+    "LICK",
+    "LILL",
+    "LILY",
+    "LUCK",
+    "LUCKILY",
+    "LUCKY",
+    "LUCY",
+    "LULL",
+    "LULU",
+    "QUICKLY",
+    "QUILL",
+    "QUILLY",
+    "UILY",
+    "ULULU",
+    "YILL"
+  ],
+  "pangrams": [
+    "QUICKLY"
+  ],
+  "maxScore": 116
+}
