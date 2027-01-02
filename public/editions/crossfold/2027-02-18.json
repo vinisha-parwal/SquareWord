@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-18",
+  "edition": 50,
+  "grid": [
+    "##SHE",
+    "#THEN",
+    "WEIRD",
+    "HARD#",
+    "ORE##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "SHE",
+      "clue": "Pronoun for a heroine"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "THEN",
+      "clue": "At that earlier time"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "WEIRD",
+      "clue": "Uncanny or offbeat"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "HARD",
+      "clue": "Difficult or firm"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "ORE",
+      "clue": "Unrefined mineral rock"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "SHIRE",
+      "clue": "English county"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "HERD",
+      "clue": "Group of grazing cattle"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "END",
+      "clue": "Final page"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TEAR",
+      "clue": "Rip in paper, or a drop of sorrow"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "WHO",
+      "clue": "Question of identity"
+    }
+  ]
+}

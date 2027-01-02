@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-02",
+  "edition": 34,
+  "grid": [
+    "##RUM",
+    "#TONE",
+    "TRAIN",
+    "EAST#",
+    "APT##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "RUM",
+      "clue": "Pirate’s drink of choice"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TONE",
+      "clue": "Shade of color or voice"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "TRAIN",
+      "clue": "Morning commuter on rails"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "EAST",
+      "clue": "Where the sun rises"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "APT",
+      "clue": "Quick-witted or well-suited"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "ROAST",
+      "clue": "Sunday oven centerpiece"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "UNIT",
+      "clue": "Single standard measure"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "MEN",
+      "clue": "Chess pieces or gentlemen"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TRAP",
+      "clue": "Snare for the unwary"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "TEA",
+      "clue": "Steeped afternoon cup"
+    }
+  ]
+}

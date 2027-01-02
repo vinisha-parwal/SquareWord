@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-05",
+  "edition": 37,
+  "grid": [
+    "##TWO",
+    "#GRIP",
+    "PAINT",
+    "RIPE#",
+    "ONE##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "TWO",
+      "clue": "Pair’s count"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GRIP",
+      "clue": "Firm hold on a handle"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "PAINT",
+      "clue": "Coat on a canvas or wall"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "RIPE",
+      "clue": "Ready to pick from the tree"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "ONE",
+      "clue": "Singular digit"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "TRIPE",
+      "clue": "Nonsense, colloquially"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "WINE",
+      "clue": "Vineyard vintage"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "OPT",
+      "clue": "Choose one path"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GAIN",
+      "clue": "Net increase"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "PRO",
+      "clue": "Seasoned specialist"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "2027-01-12",
+  "edition": 13,
+  "grid": [
+    "##SOB",
+    "#TIRE",
+    "WINCE",
+    "IDEA#",
+    "NEW##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "SOB",
+      "clue": "Cry audibly"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TIRE",
+      "clue": "Rubber ring on a rim"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "WINCE",
+      "clue": "Flinch slightly"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "IDEA",
+      "clue": "Sudden spark of thought"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "NEW",
+      "clue": "Fresh off the press"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "SINEW",
+      "clue": "Tough tendon"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "ORCA",
+      "clue": "Black-and-white ocean whale"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "BEE",
+      "clue": "Spelling contest or honey maker"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TIDE",
+      "clue": "Ocean rise and fall"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "WIN",
+      "clue": "Come out on top"
+    }
+  ]
+}

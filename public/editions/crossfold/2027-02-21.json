@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-21",
+  "edition": 53,
+  "grid": [
+    "##TWO",
+    "#SHOW",
+    "SPOKE",
+    "EASE#",
+    "ARE##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "TWO",
+      "clue": "Pair’s count"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "SHOW",
+      "clue": "Stage performance"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "SPOKE",
+      "clue": "Wheel rod, or uttered"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "EASE",
+      "clue": "Comfort without strain"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "ARE",
+      "clue": "Exist in the plural"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "THOSE",
+      "clue": "Items over there"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "WOKE",
+      "clue": "Roused from sleep"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "OWE",
+      "clue": "Have a debt to settle"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "SPAR",
+      "clue": "Practice-box lightly"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "SEA",
+      "clue": "Salty expanse"
+    }
+  ]
+}

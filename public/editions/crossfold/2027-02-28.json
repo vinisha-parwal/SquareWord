@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-28",
+  "edition": 60,
+  "grid": [
+    "##PRO",
+    "#GOOD",
+    "TRIBE",
+    "WINE#",
+    "OPT##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "PRO",
+      "clue": "Seasoned specialist"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GOOD",
+      "clue": "Above average"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "TRIBE",
+      "clue": "Close-knit clan"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "WINE",
+      "clue": "Vineyard vintage"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "OPT",
+      "clue": "Choose one path"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "POINT",
+      "clue": "Sharp tip or main idea"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "ROBE",
+      "clue": "Cozy morning garment"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "ODE",
+      "clue": "Lyric poem of praise"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "GRIP",
+      "clue": "Firm hold on a handle"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "TWO",
+      "clue": "Pair’s count"
+    }
+  ]
+}

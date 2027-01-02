@@ -170,7 +170,7 @@ export const honeycombGame: GameDefinition = {
       left.className = 'proof-meta-left';
 
       const back = document.createElement('a');
-      back.href = '#/';
+      back.href = '/';
       back.className = 'back-to-menu';
       back.textContent = '← Puzzles';
 

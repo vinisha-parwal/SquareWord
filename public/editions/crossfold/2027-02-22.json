@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-22",
+  "edition": 54,
+  "grid": [
+    "##TUB",
+    "#FINE",
+    "TRADE",
+    "HERO#",
+    "YEA##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "TUB",
+      "clue": "Soaking vessel"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "FINE",
+      "clue": "Delicate or satisfactory"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "TRADE",
+      "clue": "Swap goods"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "HERO",
+      "clue": "Story’s protagonist"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "YEA",
+      "clue": "Affirmative vote"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "TIARA",
+      "clue": "Jeweled crown"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "UNDO",
+      "clue": "Reverse a keystroke"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "BEE",
+      "clue": "Spelling contest or honey maker"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "FREE",
+      "clue": "At no cost"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "THY",
+      "clue": "Old poetic “your”"
+    }
+  ]
+}

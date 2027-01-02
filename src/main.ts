@@ -24,6 +24,8 @@ import {
 import { GAMES, getGameById } from './games/registry';
 import { openHelpModal, openKeepsakesModal, openSettingsModal } from './ui/drawers';
 
+const SITE_ORIGIN = 'https://squareword.vercel.app';
+
 let todayId = getLocalDateId();
 let prefs: PlatformPrefs = loadPrefs();
 let activeGame: MountedGame | null = null;
@@ -38,7 +40,6 @@ if (!app) {
   throw new Error('Missing #app root element.');
 }
 
-// Persistent newspaper frame.
 app.innerHTML = `
   <div class="paper-shell">
     <header class="masthead">
@@ -52,12 +53,12 @@ app.innerHTML = `
         </nav>
       </div>
       <div class="masthead-brand-row">
-        <a class="masthead-title" href="#/" data-nav-link="home">SquareWord</a>
+        <a class="masthead-title" href="/" data-nav-link="home">SquareWord</a>
         <div class="masthead-subtitle">Morning Editions &amp; Quiet Diversions</div>
       </div>
       <div class="masthead-dateline">
         <span data-dateline></span>
-        <span class="dateline-tag" data-section-tag>Daily Word</span>
+        <span class="dateline-tag" data-section-tag>Front Page</span>
       </div>
     </header>
 
@@ -85,6 +86,14 @@ function showNotice(message: string): void {
   }, 2600);
 }
 
+function updateSeoHead(title: string, description: string, path: string): void {
+  document.title = title;
+  const descEl = document.querySelector('meta[name="description"]');
+  if (descEl) descEl.setAttribute('content', description);
+  const canonEl = document.querySelector('link[rel="canonical"]');
+  if (canonEl) canonEl.setAttribute('href', `${SITE_ORIGIN}${path}`);
+}
+
 function updateMasthead(sectionLabel: string): void {
   const edNo = getEditionNumber(todayId);
   const vol = toRoman(getVolumeNumber(edNo));
@@ -105,6 +114,14 @@ function getAllSummaries() {
   return GAMES.map((g) => g.getSummary(todayId));
 }
 
+function navigate(path: string): void {
+  const clean = path.startsWith('/') ? path : `/${path}`;
+  if (window.location.pathname !== clean || window.location.hash) {
+    window.history.pushState({}, '', clean);
+  }
+  resolveRoute();
+}
+
 function mountHomeMenu(): void {
   if (activeGame) {
     activeGame.destroy();
@@ -112,7 +129,11 @@ function mountHomeMenu(): void {
   }
   currentRoute = 'home';
   updateMasthead('Front Page');
-  document.title = 'SquareWord — Daily Word Puzzles';
+  updateSeoHead(
+    'SquareWord — Daily Wordle, Honeycomb & Mini Crossword',
+    'Play daily Wordle, Honeycomb 7-letter hive, and Cross-Fold 5x5 mini crossword on SquareWord — calm newspaper puzzles saved in your browser.',
+    '/',
+  );
 
   mainEl.innerHTML = '';
   const section = document.createElement('section');
@@ -131,7 +152,7 @@ function mountHomeMenu(): void {
   for (const game of GAMES) {
     const summary = game.getSummary(todayId);
     const card = document.createElement('a');
-    card.href = `#/${game.id}`;
+    card.href = `/${game.id}`;
     card.className = 'edition-card';
 
     const statusBadge =
@@ -186,7 +207,25 @@ function mountHomeMenu(): void {
   }
 
   upcomingWrap.append(upcomingHead, upcomingList);
-  section.append(intro, list, upcomingWrap);
+
+  // Quiet editorial colophon section so search engines have meaningful crawlable copy.
+  const about = document.createElement('article');
+  about.className = 'editorial-about';
+  about.innerHTML = `
+    <h2 class="section-kicker">About SquareWord</h2>
+    <p>
+      SquareWord is a quiet, ad-free daily newspaper puzzle desk. Play a fresh five-letter
+      <strong>Wordle</strong>, spell words from the seven-letter <strong>Honeycomb</strong> hive,
+      or solve today’s 5×5 <strong>Cross-Fold</strong> mini crossword — with fast mental math and
+      word-ladder columns on the way.
+    </p>
+    <p>
+      Your progress is saved automatically in your browser until local midnight, and consecutive
+      editions earn minimalist <em>Reader’s Proof</em> cards ready to share on Instagram Stories.
+    </p>
+  `;
+
+  section.append(intro, list, upcomingWrap, about);
   mainEl.appendChild(section);
 }
 
@@ -197,7 +236,11 @@ function mountGame(game: GameDefinition): void {
   }
   currentRoute = game.id;
   updateMasthead(game.sectionLabel);
-  document.title = `SquareWord — ${game.title}`;
+  updateSeoHead(
+    `${game.title} — SquareWord`,
+    `${game.tagline} ${game.description}`,
+    `/${game.id}`,
+  );
 
   activeGame = game.mount(mainEl, {
     getTodayId: () => todayId,
@@ -212,12 +255,23 @@ function mountGame(game: GameDefinition): void {
 }
 
 function resolveRoute(): void {
-  const hash = window.location.hash.replace(/^#\/?/, '').trim();
-  if (!hash || hash === 'editions' || hash === 'home') {
+  // Support legacy #/ links cleanly by normalizing into clean path URLs.
+  if (window.location.hash.startsWith('#/')) {
+    const hashRoute = window.location.hash.replace(/^#\/?/, '').trim();
+    const target = !hashRoute || hashRoute === 'editions' || hashRoute === 'home'
+      ? '/'
+      : hashRoute === 'proof'
+        ? '/wordle'
+        : `/${hashRoute}`;
+    window.history.replaceState({}, '', target);
+  }
+
+  const slug = window.location.pathname.replace(/^\/+|\/+$/g, '').trim();
+  if (!slug || slug === 'editions' || slug === 'home') {
     mountHomeMenu();
     return;
   }
-  const found = getGameById(hash === 'proof' ? 'wordle' : hash);
+  const found = getGameById(slug === 'proof' ? 'wordle' : slug);
   if (found) {
     mountGame(found);
   } else {
@@ -225,12 +279,19 @@ function resolveRoute(): void {
   }
 }
 
-// Header controls.
+// Intercept internal SPA links so navigation feels instant.
+app.addEventListener('click', (event) => {
+  const anchor = (event.target as HTMLElement | null)?.closest('a');
+  if (!anchor) return;
+  const href = anchor.getAttribute('href');
+  if (!href || !href.startsWith('/')) return;
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  navigate(href);
+});
+
 app.querySelector('[data-nav="home"]')?.addEventListener('click', () => {
-  window.location.hash = '#/';
-  if (currentRoute !== 'home') {
-    mountHomeMenu();
-  }
+  navigate('/');
 });
 
 app.querySelector('[data-open="keepsakes"]')?.addEventListener('click', () => {
@@ -255,9 +316,9 @@ app.querySelector('[data-open="settings"]')?.addEventListener('click', () => {
   );
 });
 
+window.addEventListener('popstate', resolveRoute);
 window.addEventListener('hashchange', resolveRoute);
 
-// Watch for midnight rollover even if the tab stays open overnight.
 createMidnightWatcher(todayId, (newId, prevId) => {
   todayId = newId;
   if (currentRoute === 'home') {
@@ -268,7 +329,6 @@ createMidnightWatcher(todayId, (newId, prevId) => {
   }
 });
 
-// Keep open tabs synchronized.
 onCrossTabStorageChange(STORAGE_PREFIX, () => {
   prefs = loadPrefs();
   setSoundEnabled(prefs.sound);
@@ -280,5 +340,4 @@ onCrossTabStorageChange(STORAGE_PREFIX, () => {
   }
 });
 
-// Boot.
 resolveRoute();

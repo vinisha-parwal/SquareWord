@@ -1,0 +1,122 @@
+{
+  "id": "2027-01-21",
+  "edition": 22,
+  "grid": [
+    "##PRO",
+    "#THAN",
+    "BRAVE",
+    "EASE#",
+    "EYE##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "PRO",
+      "clue": "Seasoned specialist"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "THAN",
+      "clue": "Word used in comparisons"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "BRAVE",
+      "clue": "Courageous"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "EASE",
+      "clue": "Comfort without strain"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "EYE",
+      "clue": "Organ of sight"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "PHASE",
+      "clue": "Stage of the moon"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "RAVE",
+      "clue": "Glowing review"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "ONE",
+      "clue": "Singular digit"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "TRAY",
+      "clue": "Cafeteria carrier"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "BEE",
+      "clue": "Spelling contest or honey maker"
+    }
+  ]
+}

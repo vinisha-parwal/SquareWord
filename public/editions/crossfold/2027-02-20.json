@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-20",
+  "edition": 52,
+  "grid": [
+    "##THE",
+    "#THEY",
+    "WHOLE",
+    "HARP#",
+    "OWN##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "THE",
+      "clue": "Most common English word"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "THEY",
+      "clue": "Plural pronoun"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "WHOLE",
+      "clue": "Complete, unbroken"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "HARP",
+      "clue": "Stringed instrument"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "OWN",
+      "clue": "Possess outright"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "THORN",
+      "clue": "Rose stem’s defense"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "HELP",
+      "clue": "Lend a hand"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "EYE",
+      "clue": "Organ of sight"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "THAW",
+      "clue": "Springtime melt"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "WHO",
+      "clue": "Question of identity"
+    }
+  ]
+}

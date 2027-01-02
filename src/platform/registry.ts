@@ -58,9 +58,9 @@ export interface UpcomingColumn {
  */
 export const UPCOMING_COLUMNS: UpcomingColumn[] = [
   {
-    title: 'Cross-Fold',
-    sectionLabel: 'Mini Puzzle',
-    description: 'A quiet 5×5 weekend crossword set in short clues.',
+    title: 'Mental Math',
+    sectionLabel: 'Number Press',
+    description: 'Quick daily arithmetic sprints — sharpen your head without a calculator.',
   },
   {
     title: 'Margin',

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F4F0E8"/>
+  <rect x="44" y="44" width="1112" height="542" fill="none" stroke="#1C1917" stroke-width="3"/>
+  <rect x="58" y="58" width="1084" height="514" fill="none" stroke="#CFC7B8" stroke-width="1.5"/>
+  <text x="600" y="132" text-anchor="middle" font-family="ui-monospace, monospace" font-size="20" letter-spacing="4" fill="#766E63">DAILY NEWSPAPER PUZZLES</text>
+  <line x1="120" y1="162" x2="1080" y2="162" stroke="#1C1917" stroke-width="2.5"/>
+  <line x1="120" y1="170" x2="1080" y2="170" stroke="#CFC7B8" stroke-width="1"/>
+  <text x="600" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="88" font-weight="700" letter-spacing="10" fill="#1C1917">SQUAREWORD</text>
+  <text x="600" y="352" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#4E473F">Wordle · Honeycomb · Cross-Fold</text>
+  <g transform="translate(430, 405)">
+    <rect x="0" y="0" width="56" height="56" fill="#5B7A5E"/>
+    <rect x="68" y="0" width="56" height="56" fill="#C28D38"/>
+    <rect x="136" y="0" width="56" height="56" fill="#8C857B"/>
+    <rect x="204" y="0" width="56" height="56" fill="#5B7A5E"/>
+    <rect x="272" y="0" width="56" height="56" fill="#5B7A5E"/>
+  </g>
+  <text x="600" y="535" text-anchor="middle" font-family="ui-monospace, monospace" font-size="18" letter-spacing="3" fill="#766E63">SQUAREWORD.VERCEL.APP</text>
+</svg>

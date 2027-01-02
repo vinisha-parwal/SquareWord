@@ -1,0 +1,122 @@
+{
+  "id": "2027-02-04",
+  "edition": 36,
+  "grid": [
+    "##WHO",
+    "#VIEW",
+    "TIDAL",
+    "USED#",
+    "BAN##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "WHO",
+      "clue": "Question of identity"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "VIEW",
+      "clue": "Window’s scenic outlook"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "TIDAL",
+      "clue": "Driven by the moon and sea"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "USED",
+      "clue": "Secondhand, like a vintage book"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "BAN",
+      "clue": "Official prohibition"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "WIDEN",
+      "clue": "Make broader"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "HEAD",
+      "clue": "Front of the line or top"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "OWL",
+      "clue": "Night-flying bird"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "VISA",
+      "clue": "Passport stamp for entry"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "TUB",
+      "clue": "Soaking vessel"
+    }
+  ]
+}

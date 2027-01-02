@@ -1,0 +1,122 @@
+{
+  "id": "2027-03-13",
+  "edition": 73,
+  "grid": [
+    "##SKI",
+    "#STIR",
+    "SPACE",
+    "PARK#",
+    "ANT##"
+  ],
+  "numbers": [
+    [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "across": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "SKI",
+      "clue": "Glide down snowy slopes"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "STIR",
+      "clue": "Mix with a wooden spoon"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "SPACE",
+      "clue": "Room between paragraphs"
+    },
+    {
+      "num": 6,
+      "row": 3,
+      "col": 0,
+      "answer": "PARK",
+      "clue": "Green square in the city"
+    },
+    {
+      "num": 7,
+      "row": 4,
+      "col": 0,
+      "answer": "ANT",
+      "clue": "Tiny picnic visitor"
+    }
+  ],
+  "down": [
+    {
+      "num": 1,
+      "row": 0,
+      "col": 2,
+      "answer": "START",
+      "clue": "First step"
+    },
+    {
+      "num": 2,
+      "row": 0,
+      "col": 3,
+      "answer": "KICK",
+      "clue": "Boot strike"
+    },
+    {
+      "num": 3,
+      "row": 0,
+      "col": 4,
+      "answer": "IRE",
+      "clue": "Quiet anger"
+    },
+    {
+      "num": 4,
+      "row": 1,
+      "col": 1,
+      "answer": "SPAN",
+      "clue": "Bridge’s reach"
+    },
+    {
+      "num": 5,
+      "row": 2,
+      "col": 0,
+      "answer": "SPA",
+      "clue": "Mineral bathhouse"
+    }
+  ]
+}
